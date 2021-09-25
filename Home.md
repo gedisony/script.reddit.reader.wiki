@@ -32,7 +32,8 @@ If everything is successful, you will see the Refresh Token, Access Token, Scope
 **Click on 'OK' again to save the setting.**
 
 The add-on can now access subreddits that your reddit account can.
-If you do not want the add-on to have this permission anymore, click on [Click here to revoke the Refresh Token]
+If you no longer want the add-on to have this permission anymore, click on [Revoke refresh Token]
+Once the token is revoked, the code you entered is no longer valid and will need to get a new code. 
 
 
 
