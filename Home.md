@@ -14,7 +14,7 @@ If you agree to this request, click on 'Allow'
 You will be redirected to a website on your computer that most likely doesn't exist.
 ![error](http://imgur.com/NUGurA2.png)
 
-Copy the hilighted code into your kodi settings. 
+Copy the hilighted code into your kodi settings. Do not include the #_ characters at the end
 ![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
 _If you don't have a keyboard handy, An android app called Kore allows you to 'Send text to media center'. Email yourself a copy of the code and copy/paste this code into the 'Send text to media center' in Kore._
